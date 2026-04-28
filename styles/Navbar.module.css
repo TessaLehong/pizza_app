@@ -1,0 +1,87 @@
+.navbar {
+  background: #111;
+  color: white;
+  padding: 18px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid #e63946;
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #e63946;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  letter-spacing: 0.5px;
+}
+
+.menu {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.link {
+  text-decoration: none;
+  color: #ccc;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 20px;
+  transition: color 0.2s, background 0.2s;
+}
+
+.link:hover {
+  color: #fff;
+  background: rgba(255,255,255,0.08);
+}
+
+.active {
+  color: #e63946;
+}
+
+.orderBtn {
+  text-decoration: none;
+  background: #e63946;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 20px;
+  margin-left: 8px;
+  transition: background 0.2s;
+}
+
+.orderBtn:hover {
+  background: #c1121f;
+}
+
+.logoutBtn {
+  background: transparent;
+  border: 1.5px solid #e63946;
+  color: #e63946;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 7px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: inherit;
+  margin-left: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.logoutBtn:hover {
+  background: #e63946;
+  color: #fff;
+}

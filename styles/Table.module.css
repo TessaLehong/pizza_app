@@ -1,0 +1,265 @@
+.tableWrapper {
+  background: #fff;
+  border: 1px solid #e8e0d8;
+  border-radius: 16px;
+  overflow: hidden;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.th {
+  background: #faf8f5;
+  color: #555;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e8e0d8;
+  white-space: nowrap;
+}
+
+.tr {
+  border-bottom: 1px solid #f0e8df;
+  transition: background 0.15s;
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tr:hover {
+  background: #faf8f5;
+}
+
+.td {
+  padding: 14px 16px;
+  color: #333;
+  vertical-align: middle;
+}
+
+.refText {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #e63946;
+  letter-spacing: 0.5px;
+}
+
+.nameText {
+  font-weight: 600;
+  color: #1a0a00;
+}
+
+.totalText {
+  font-weight: 700;
+  color: #1a0a00;
+}
+
+.statusSelect {
+  padding: 6px 10px;
+  border: 1.5px solid #e0d8d0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #333;
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.statusSelect:focus {
+  border-color: #e63946;
+}
+
+.viewBtn {
+  background: #1a0a00;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.viewBtn:hover {
+  background: #e63946;
+}
+
+.empty {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  margin: 0 0 12px;
+}
+
+.emptyText {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a0a00;
+  margin: 0 0 6px;
+}
+
+.emptySub {
+  font-size: 14px;
+  color: #999;
+  margin: 0;
+}
+
+.tableFooter {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.count {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}.tableWrapper {
+  background: #fff;
+  border: 1px solid #e8e0d8;
+  border-radius: 16px;
+  overflow: hidden;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.th {
+  background: #faf8f5;
+  color: #555;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 14px 16px;
+  text-align: left;
+  border-bottom: 1px solid #e8e0d8;
+  white-space: nowrap;
+}
+
+.tr {
+  border-bottom: 1px solid #f0e8df;
+  transition: background 0.15s;
+}
+
+.tr:last-child {
+  border-bottom: none;
+}
+
+.tr:hover {
+  background: #faf8f5;
+}
+
+.td {
+  padding: 14px 16px;
+  color: #333;
+  vertical-align: middle;
+}
+
+.refText {
+  font-family: 'Courier New', monospace;
+  font-size: 12px;
+  font-weight: 700;
+  color: #e63946;
+  letter-spacing: 0.5px;
+}
+
+.nameText {
+  font-weight: 600;
+  color: #1a0a00;
+}
+
+.totalText {
+  font-weight: 700;
+  color: #1a0a00;
+}
+
+.statusSelect {
+  padding: 6px 10px;
+  border: 1.5px solid #e0d8d0;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: inherit;
+  color: #333;
+  background: #fff;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.statusSelect:focus {
+  border-color: #e63946;
+}
+
+.viewBtn {
+  background: #1a0a00;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.viewBtn:hover {
+  background: #e63946;
+}
+
+.empty {
+  padding: 80px 24px;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  margin: 0 0 12px;
+}
+
+.emptyText {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a0a00;
+  margin: 0 0 6px;
+}
+
+.emptySub {
+  font-size: 14px;
+  color: #999;
+  margin: 0;
+}
+
+.tableFooter {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.count {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}

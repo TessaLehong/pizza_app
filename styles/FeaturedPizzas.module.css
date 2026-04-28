@@ -1,0 +1,223 @@
+.section {
+  background: #faf8f5;
+  padding: 96px 0;
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #e63946;
+  margin: 0 0 12px;
+}
+
+.title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 38px;
+  font-weight: 700;
+  color: #1a0a00;
+  margin: 0 0 14px;
+}
+
+.sub {
+  color: #777;
+  font-size: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 64px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8e0d8;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Real image */
+.imgWrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+}
+
+.img {
+  object-fit: cover;
+}
+
+/* Emoji fallback */
+.emojiWrapper {
+  width: 100%;
+  height: 200px;
+  background: #f5ede4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emoji {
+  font-size: 72px;
+  line-height: 1;
+}
+
+/* Card body */
+.cardBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e63946;
+  background: rgba(230, 57, 70, 0.1);
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.cardName {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #1a0a00;
+  margin: 0 0 8px;
+}
+
+.cardDesc {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.6;
+  margin: 0 0 14px;
+  flex: 1;
+}
+
+.toppings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.topping {
+  font-size: 11px;
+  color: #555;
+  background: #f0ebe4;
+  border-radius: 12px;
+  padding: 3px 10px;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid #f0e8df;
+  margin-top: auto;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: 800;
+  color: #e63946;
+}
+
+.orderBtn {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a0a00;
+  transition: color 0.2s;
+}
+
+.orderBtn:hover {
+  color: #e63946;
+}
+
+/* CTA banner */
+.cta {
+  background: #1a0a00;
+  border-radius: 20px;
+  padding: 48px 40px;
+  text-align: center;
+}
+
+.ctaText {
+  font-size: 20px;
+  color: #ccc;
+  margin: 0 0 24px;
+  font-family: Georgia, serif;
+}
+
+.ctaBtn {
+  text-decoration: none;
+  background: #e63946;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 40px;
+  display: inline-block;
+  transition: background 0.2s;
+}
+
+.ctaBtn:hover {
+  background: #c1121f;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 64px 0;
+  }
+
+  .cta {
+    padding: 36px 24px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+}

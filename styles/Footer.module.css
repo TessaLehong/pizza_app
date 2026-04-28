@@ -1,0 +1,107 @@
+.footer {
+  background: #111;
+  color: white;
+  padding: 64px 0 0;
+}
+
+.wrapper {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.top {
+  display: flex;
+  justify-content: space-between;
+  gap: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  flex-wrap: wrap;
+}
+
+.brand {
+  max-width: 280px;
+}
+
+.logo {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: #e63946;
+  margin: 0 0 12px;
+}
+
+.brandDesc {
+  font-size: 14px;
+  color: #777;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.links {
+  display: flex;
+  gap: 64px;
+  flex-wrap: wrap;
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.groupTitle {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #e63946;
+  margin: 0 0 4px;
+}
+
+.link {
+  text-decoration: none;
+  font-size: 14px;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.link:hover {
+  color: #fff;
+}
+
+.infoText {
+  font-size: 14px;
+  color: #888;
+  margin: 0;
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.copy {
+  font-size: 13px;
+  color: #555;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .top {
+    flex-direction: column;
+  }
+
+  .links {
+    gap: 32px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
